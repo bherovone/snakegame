@@ -1,1 +1,22 @@
 @import "tailwindcss";
+
+html, body {
+  overflow: hidden;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  background-color: #0f172a;
+}
+
+/* Score pop animation */
+@keyframes score-pop {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+.score-pop {
+  animation: score-pop 0.3s ease;
+}
